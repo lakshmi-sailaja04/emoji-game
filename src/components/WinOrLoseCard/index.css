@@ -1,0 +1,53 @@
+
+.win-lose-card {
+  display: flex;
+  gap: 20px;
+  border: 1px solid white;
+  border-radius: 5px;
+  align-items: center;
+  padding: 10px;
+}
+.win-lose-details {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+.result-img {
+  height: 250px;
+  width: 250px;
+}
+
+.play-btn {
+  background-color: #ffce27;
+  border-radius: 4px;
+  color: black;
+  height: 25px;
+  width: 90px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+.result-heading {
+  color: white;
+  font-size: 25px;
+  font-family:'Bree Serif';
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.score-text {
+  color: #6a59ff;
+  font-size: 25px;
+  font-weight: bold;
+}
+.score-heading {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+.details p,
+.details button {
+  margin: 4px 0;
+  text-align: center;
+}

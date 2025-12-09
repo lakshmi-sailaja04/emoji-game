@@ -1,0 +1,35 @@
+/* Write your code here. */
+/* .emoji {
+  height: 70px;
+  width: 70px;
+}
+.emoji-card {
+  background-color: black;
+  margin: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70px;
+  width: 70px;
+} */
+.emoji-card {
+  height: 120px;
+  width: 120px;
+  margin: 10px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.emoji {
+  height: 70px;
+  width: 70px;
+}
+.emoji-button {
+  background: none;
+  border: none;
+  outline: none;
+}
